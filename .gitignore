@@ -1,2 +1,5 @@
 node_modules/
 downloads/
+.env
+.env.*
+!.env.example
